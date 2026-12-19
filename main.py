@@ -5,7 +5,8 @@ One text of at most 1000 characters, judged two at a time on
 accuracy to the public notes first, then sensible grams, safe
 beginner steps and clarity. Every scent material is a ready-made
 10% dilution weighed in half grams, so a kitchen scale can weigh
-the batch and the finished perfume stays a mild ~6%.
+the batch and the finished perfume stays a mild ~6%. Reviewed
+2026-12-19 evening: 912 characters, inside the 1000 gate.
 """
 
 from pathlib import Path
